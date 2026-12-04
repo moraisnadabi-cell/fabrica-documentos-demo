@@ -1,0 +1,18 @@
+nome: "Prefeitura de Exemplo"
+perfil: municipal
+tratamento: formal
+estilo: simples
+formato_identificacao: "{rotulo} Nº {numero}/{ano} - {sigla}"
+digitos_numero: 3
+sigla_orgao: "EXEMP"
+orgao_linhas:
+  - "MUNICÍPIO DE EXEMPLO"
+  - "PREFEITURA MUNICIPAL DE EXEMPLO"
+  - "SECRETARIA MUNICIPAL DE EXEMPLO"
+rodape_contato: ""
+brasao: ""
+cidade_padrao: "Cidade Exemplo/EX"
+signatarios:
+  - nome: "Fulano de Tal"
+    cargo: "Secretário Municipal de Exemplo"
+    ato: "Decreto nº 001/2026"

@@ -1,0 +1,17 @@
+# MODELO EM BRANCO. Para cadastrar um cliente:
+#   1) copie esta pasta para clientes/<nome_do_cliente>/   (sem o "_" no início)
+#   2) preencha os campos abaixo com os dados reais
+#   3) coloque o brasão/logo na mesma pasta (PNG ou JPG) e informe o nome em "brasao"
+nome: ""                     # como aparece na lista de clientes
+perfil: municipal            # federal | municipal | escola | empresa
+sigla_orgao: ""              # entra no número: Ofício nº 01/2026/SIGLA
+orgao_linhas: []             # timbre, uma linha por item, com acentos. Ex.:
+                             #   - "Estado do ..."
+                             #   - "Prefeitura Municipal de ..."
+rodape_contato: ""           # endereço / telefone / e-mail (opcional)
+brasao: ""                   # ex.: brasao.png (arquivo nesta pasta; opcional)
+cidade_padrao: ""            # ex.: Cidade/UF
+# Só estes signatários poderão assinar. Lista vazia = qualquer signatário.
+signatarios: []
+#  - nome: ""
+#    cargo: ""
